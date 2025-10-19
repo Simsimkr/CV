@@ -1,0 +1,35 @@
+.section {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  min-height: 400px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.section h2 {
+  color: #007bff;
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+.section h3 {
+  color: #6c757d;
+}
+
+.section ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.section ul li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 0;
+}
+
+.section ul li:before {
+  content: none;
+}

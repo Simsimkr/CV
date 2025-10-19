@@ -1,0 +1,49 @@
+.title-page {
+  text-align: center;
+}
+
+.title-page .profile {
+  margin-bottom: 20px;
+}
+
+.title-page .bio, .title-page .quick-links {
+  text-align: left !important;
+  max-width: 800px;
+  margin: 20px auto;
+  margin-left: 0 !important;
+}
+
+.title-page .quick-links ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.title-page .quick-links ul li {
+  margin-bottom: 10px;
+}
+
+.title-page .quick-links ul li a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.title-page .quick-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.title-page a {
+  color: #007bff;
+}
+
+.title-page a:hover {
+  text-decoration: underline;
+}
+
+.section .profile-img {
+  border-radius: 50%;
+  border: 5px solid #007bff;
+  width: 200px;
+  height: 200px;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
